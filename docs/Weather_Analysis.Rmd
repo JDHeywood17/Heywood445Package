@@ -1,0 +1,17 @@
+---
+title: "Flagstaff Weather Analysis"
+author: "JD Heywood"
+date: "2026-12-03"
+output: pdf_document
+---
+
+```{r}
+library(Heywood445Package)
+library(ggplot2)
+
+ggplot(Flagstaff_Weather, aes(x = DATE, y = TMAX)) +
+  geom_line() +
+  labs(title = "Daily Maximum Temperature at Pulliam Airport, Flagstaff",
+       x = "Date", y = "Max Temperature")
+```
+
